@@ -1,0 +1,1 @@
+Open `outbreak.sln` project

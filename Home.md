@@ -1,1 +1,1 @@
-Welcome to the outbreak wiki!
+Welcome to the wiki! the unique and unmatched documentation for Zombie Outbreak Framework.

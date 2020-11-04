@@ -20,7 +20,9 @@ public partial class Example : BaseScript
 {
     Translation Translate { get; } = new Translation("EN");
     public Example()
-    {Events(); Locales();
+    {
+        Events();
+        Locales();
 
         Console.Debug(Translate._("Example:Test"));//Prints "This is a Example"
 

@@ -15,7 +15,7 @@
 - Player Module
   - [GetDataDatabase](https://github.com/Dislaik/outbreak/wiki/GetDataDatabase)
   - [AddItem](https://github.com/Dislaik/outbreak/wiki/AddItem)
-  - [RemoveInventoryItem](https://github.com/Dislaik/outbreak/wiki/RemoveInventoryItem)
+  - [RemoveItem](https://github.com/Dislaik/outbreak/wiki/RemoveItem)
   - [AddWeapon](https://github.com/Dislaik/outbreak/wiki/AddWeapon)
   - [RemoveWeapon](https://github.com/Dislaik/outbreak/wiki/RemoveWeapon)
   - [AddWeaponAmmo](https://github.com/Dislaik/outbreak/wiki/AddWeaponAmmo)

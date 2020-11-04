@@ -16,7 +16,7 @@ public void Example([FromSource] CitizenFX.Core.Player Source)
 {
     if (Player.CanCarryItem(Source, "something", 2)) //Check if player can carry item "something" x2
     {
-        Player.AddItem(Source, "something", 2); //Add Item to player inventory
+        Player.AddItem(Source, "something", 2); //Added item to player inventory
     }
     else
     {

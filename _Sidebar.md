@@ -9,6 +9,9 @@
   - [Translation](https://github.com/Dislaik/outbreak/wiki/Translation)
 ***
 **Client Side**
+- UI Module
+  - [ShowNotification](https://github.com/Dislaik/outbreak/wiki/ShowNotification)
+
 ***
 **Server Side**
 
@@ -23,3 +26,5 @@
   - [CanCarryItem](https://github.com/Dislaik/outbreak/wiki/CanCarryItem)
   - [HasWeapon](https://github.com/Dislaik/outbreak/wiki/HasWeapon)
   - [GetName](https://github.com/Dislaik/outbreak/wiki/GetName)
+
+- UI Module

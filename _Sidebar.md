@@ -1,8 +1,2 @@
-<ul>
-  <li>Top level page
-    <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
-    </ul>
-</li>
-</ul>
+Player Module
+- [GetDataDatabase](https://github.com/Dislaik/outbreak/wiki/Player-Module)

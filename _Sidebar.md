@@ -1,7 +1,12 @@
 [Home](https://github.com/Dislaik/outbreak/wiki)
 
+**Scripting Manual**
+- Events
+  - [Listening Events](https://github.com/Dislaik/outbreak/wiki/ListeningEvents)
+  - [Triggering Events](https://github.com/Dislaik/outbreak/wiki/TriggeringEvents)
+***
 **Client Side**
-
+***
 **Server Side**
 
 - Player Module

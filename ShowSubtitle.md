@@ -13,6 +13,6 @@ UI.ShowSubtitle(Message, Duration)
 ```csharp
 public void Example()
 {
-    UI.ShowSubtitle("This is a notification", 3000);
+    UI.ShowSubtitle("This is a subtitle", 3000);
 }
 ```

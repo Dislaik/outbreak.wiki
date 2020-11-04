@@ -1,5 +1,7 @@
 [Home](https://github.com/Dislaik/outbreak/wiki)
 
+[Installation](https://github.com/Dislaik/outbreak/wiki/Configure-Framework)
+
 **Scripting Manual**
 - Events
   - [Listening Events](https://github.com/Dislaik/outbreak/wiki/Listening-Events)

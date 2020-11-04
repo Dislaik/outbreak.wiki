@@ -3,3 +3,4 @@ Player Module
 - [AddInventoryItem](https://github.com/Dislaik/outbreak/wiki/AddInventoryItem)
 - [RemoveInventoryItem](https://github.com/Dislaik/outbreak/wiki/RemoveInventoryItem)
 - [AddWeapon](https://github.com/Dislaik/outbreak/wiki/AddWeapon)
+- [RemoveWeapon](https://github.com/Dislaik/outbreak/wiki/RemoveWeapon)

@@ -2,7 +2,7 @@
 ```csharp
 public partial class Example
 {
-    public void Translations()
+    public void Locales()
     {
         Translate.Locale["EN"] = new Dictionary<string, string>(){
             {"Example:Test", "This is a Example"}
@@ -20,7 +20,7 @@ public partial class Example : BaseScript
 {
     Translation Translate { get; } = new Translation("EN");
     public Example()
-    {Events(); Translations();
+    {Events(); Locales();
 
         Console.Debug(Translate._("Example:Test"));//Prints "This is a Example"
 

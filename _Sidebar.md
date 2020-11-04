@@ -30,3 +30,4 @@
 
 - UI Module
   - [ShowNotification](https://github.com/Dislaik/outbreak/wiki/ShowNotification-)
+  - [ShowSubtitle](https://github.com/Dislaik/outbreak/wiki/ShowSubtitle-)

@@ -1,5 +1,7 @@
-### `Player.RemoveWeapon(Source, Name)`
-This function remove a weapon from player.
+```csharp
+Player.RemoveWeapon(Source, Name)
+```
+> *This function remove a weapon from player.*
 
 #### Arguments
 | Argument | Type | Optional | Default Value | Explanation |

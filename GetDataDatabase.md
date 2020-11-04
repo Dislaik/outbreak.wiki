@@ -1,5 +1,7 @@
-### `Player.GetDataDatabase(Source)`
-This function returns information about the player.
+```csharp
+Player.GetDataDatabase(Source)
+```
+> *This function returns information about the player.*
 
 #### Arguments
 | Argument | Type | Optional | Default Value | Explanation |

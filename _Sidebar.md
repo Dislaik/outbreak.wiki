@@ -1,6 +1,6 @@
 [Home](https://github.com/Dislaik/outbreak/wiki)
 
-[Installation](https://github.com/Dislaik/outbreak/wiki/Configure-Framework)
+[Installation](https://github.com/Dislaik/outbreak/wiki/Installation)
 
 **Scripting Manual**
 - Events

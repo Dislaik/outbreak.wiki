@@ -18,7 +18,7 @@ public partial class Example
 ```csharp
 public partial class Example : BaseScript
 {
-    Translation Translate { get; } = new Translation("EN");
+    Translation Translate { get; } = new Translation(Config.Lang);
     public Example()
     {
         Events();

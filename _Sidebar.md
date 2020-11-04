@@ -22,3 +22,4 @@
   - [RemoveWeaponAmmo](https://github.com/Dislaik/outbreak/wiki/RemoveWeaponAmmo)
   - [CanCarryItem](https://github.com/Dislaik/outbreak/wiki/CanCarryItem)
   - [HasWeapon](https://github.com/Dislaik/outbreak/wiki/HasWeapon)
+  - [GetName](https://github.com/Dislaik/outbreak/wiki/GetName)

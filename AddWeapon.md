@@ -1,5 +1,7 @@
-### `Player.AddWeapon(Source, Name, Ammo, Component, Tint)`
-This function add an weapon to player.
+```csharp
+Player.AddWeapon(Source, Name, Ammo, Component, Tint)
+```
+> *This function add an weapon to player.*
 
 #### Arguments
 | Argument | Type | Optional | Default Value | Explanation |

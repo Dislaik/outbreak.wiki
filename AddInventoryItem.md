@@ -1,5 +1,7 @@
-### `Player.AddInventoryItem(Source, Name, Amount)`
-This function add an item to player inventory.
+```csharp
+Player.AddInventoryItem(Source, Name, Amount)
+```
+> *This function add an item to player inventory.*
 
 #### Arguments
 | Argument | Type | Optional | Default Value | Explanation |

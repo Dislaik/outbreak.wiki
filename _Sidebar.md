@@ -18,3 +18,5 @@
   - [RemoveInventoryItem](https://github.com/Dislaik/outbreak/wiki/RemoveInventoryItem)
   - [AddWeapon](https://github.com/Dislaik/outbreak/wiki/AddWeapon)
   - [RemoveWeapon](https://github.com/Dislaik/outbreak/wiki/RemoveWeapon)
+  - [AddWeaponAmmo](https://github.com/Dislaik/outbreak/wiki/AddWeaponAmmo)
+  - [RemoveWeaponAmmo](https://github.com/Dislaik/outbreak/wiki/RemoveWeaponAmmo)

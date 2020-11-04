@@ -12,6 +12,6 @@ This function remove an item to player inventory.
 ```csharp
 public void Example([FromSource] CitizenFX.Core.Player Source)
 {
-    Player.RemoveInventoryItem(Source, "Something", 3) //Removed item "Something" x3 to Player
+    Player.RemoveInventoryItem(Source, "Something", 3) //Removed item "Something" x3 of Player
 }
 ```

@@ -2,8 +2,8 @@
 
 **Scripting Manual**
 - Events
-  - [Listening Events](https://github.com/Dislaik/outbreak/wiki/ListeningEvents)
-  - [Triggering Events](https://github.com/Dislaik/outbreak/wiki/TriggeringEvents)
+  - [Listening Events](https://github.com/Dislaik/outbreak/wiki/Listening-Events)
+  - [Triggering Events](https://github.com/Dislaik/outbreak/wiki/Triggering-Events)
 ***
 **Client Side**
 ***

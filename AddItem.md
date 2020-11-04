@@ -1,5 +1,5 @@
 ```csharp
-Player.AddInventoryItem(Source, Name, Amount)
+Player.AddItem(Source, Name, Amount)
 ```
 > *This function add an item to player inventory.*
 
@@ -14,6 +14,6 @@ Player.AddInventoryItem(Source, Name, Amount)
 ```csharp
 public void Example([FromSource] CitizenFX.Core.Player Source)
 {
-    Player.AddInventoryItem(Source, "Something", 3) //Added item "Something" x3 to player
+    Player.AddItem(Source, "Something", 3) //Added item "Something" x3 to player
 }
 ```

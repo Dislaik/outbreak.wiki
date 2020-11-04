@@ -28,3 +28,4 @@
   - [GetName](https://github.com/Dislaik/outbreak/wiki/GetName)
 
 - UI Module
+  - [ShowNotification](https://github.com/Dislaik/outbreak/wiki/ShowNotification-)

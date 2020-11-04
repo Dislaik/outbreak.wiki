@@ -21,6 +21,6 @@ public void Example([FromSource] CitizenFX.Core.Player Source)
 {
     dynamic PlayerData = Player.GetDataDatabase(Source);
     string PlayerName = PlayerData.Name;
-    Console.Debug(PlayerName); //Prints Name of the player
+    Console.Debug(PlayerName); //Prints name of the player
 }
 ```

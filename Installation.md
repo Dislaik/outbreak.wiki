@@ -1,3 +1,8 @@
+## Requirements
+- [Visual Studio 2019](https://visualstudio.microsoft.com/es/vs/)
+- [MariaDB](https://downloads.mariadb.org/)
+
+## Installation
 
 1. Put `outbreak` folder in your folder resources
 2. Add the framework in your `server.cfg`

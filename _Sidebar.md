@@ -6,6 +6,7 @@
 - Events
   - [Listening Events](https://github.com/Dislaik/outbreak/wiki/Listening-Events)
   - [Triggering Events](https://github.com/Dislaik/outbreak/wiki/Triggering-Events)
+  - [Register Item](https://github.com/Dislaik/outbreak/wiki/Register-Item)
 - Data
   - [Config](https://github.com/Dislaik/outbreak/wiki/Config)
   - [Translation](https://github.com/Dislaik/outbreak/wiki/Translation)

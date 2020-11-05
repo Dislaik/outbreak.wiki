@@ -1,5 +1,5 @@
 ## Requirements
-- [Visual Studio 2019](https://visualstudio.microsoft.com/es/vs/)
+- [Visual Studio](https://visualstudio.microsoft.com/es/vs/)
 - [MariaDB](https://downloads.mariadb.org/)
 
 ## Installation
